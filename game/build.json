@@ -1,45 +1,45 @@
 {
- "buildId": "web-14db624981ce",
- "version": "2026.11.30.1",
+ "buildId": "web-da44504d3ad2",
+ "version": "2026.12.07.1",
  "downloadMB": 186,
- "loader": "game/f1e3d1cdaf9b3036.loader.js",
+ "loader": "game/9fac06019ca797d8.loader.js",
  "files": {
   "data": {
    "chunks": [
-    "game/chunks/52fc3f4e72c743f7.data.0.bin",
-    "game/chunks/52fc3f4e72c743f7.data.1.bin",
-    "game/chunks/52fc3f4e72c743f7.data.2.bin",
-    "game/chunks/52fc3f4e72c743f7.data.3.bin",
-    "game/chunks/52fc3f4e72c743f7.data.4.bin",
-    "game/chunks/52fc3f4e72c743f7.data.5.bin",
-    "game/chunks/52fc3f4e72c743f7.data.6.bin",
-    "game/chunks/52fc3f4e72c743f7.data.7.bin",
-    "game/chunks/52fc3f4e72c743f7.data.8.bin",
-    "game/chunks/52fc3f4e72c743f7.data.9.bin",
-    "game/chunks/52fc3f4e72c743f7.data.10.bin"
+    "game/chunks/f985fe2b64fc28e5.data.0.bin",
+    "game/chunks/f985fe2b64fc28e5.data.1.bin",
+    "game/chunks/f985fe2b64fc28e5.data.2.bin",
+    "game/chunks/f985fe2b64fc28e5.data.3.bin",
+    "game/chunks/f985fe2b64fc28e5.data.4.bin",
+    "game/chunks/f985fe2b64fc28e5.data.5.bin",
+    "game/chunks/f985fe2b64fc28e5.data.6.bin",
+    "game/chunks/f985fe2b64fc28e5.data.7.bin",
+    "game/chunks/f985fe2b64fc28e5.data.8.bin",
+    "game/chunks/f985fe2b64fc28e5.data.9.bin",
+    "game/chunks/f985fe2b64fc28e5.data.10.bin"
    ],
    "mime": "application/octet-stream",
-   "bytes": 179412224,
-   "uncompressedBytes": 199413528,
-   "sha256": "52fc3f4e72c743f773646054b3dbf7034ae84ce98b113c00bfd72202d62fb4bc"
+   "bytes": 179447138,
+   "uncompressedBytes": 199451748,
+   "sha256": "f985fe2b64fc28e57e059e8dfd81ab093c215b3ae041d1410b6b4e9626c44e04"
   },
   "framework.js": {
    "chunks": [
-    "game/chunks/0dd663a33f859841.framework.js.0.bin"
+    "game/chunks/f08f1b677f5de621.framework.js.0.bin"
    ],
    "mime": "application/javascript",
-   "bytes": 91544,
+   "bytes": 91528,
    "uncompressedBytes": 436878,
-   "sha256": "0dd663a33f85984125c77bad420d6516f5d8a15fbe731fd7e7c1028dd5b0b32a"
+   "sha256": "f08f1b677f5de6215a63659bc0c2a105d6cdc4edeb780b89fd0c2bc51c65be17"
   },
   "wasm": {
    "chunks": [
-    "game/chunks/4fe8e5631ac68d53.wasm.0.bin"
+    "game/chunks/b3c4bfeec99a450f.wasm.0.bin"
    ],
    "mime": "application/wasm",
-   "bytes": 15140587,
-   "uncompressedBytes": 53315752,
-   "sha256": "4fe8e5631ac68d532e40fcae4abc9e1488c3a57a18fe83ee6a41e7f453cf75de"
+   "bytes": 15140953,
+   "uncompressedBytes": 53333806,
+   "sha256": "b3c4bfeec99a450f7e03907dca7efb0c2246194fb0a9504599398aa2d9d32ddb"
   }
  }
 }
