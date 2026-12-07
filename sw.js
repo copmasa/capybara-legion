@@ -7,7 +7,7 @@
  * second full copy of the game sits in page memory. Chunks are cached under
  * their content hash, so a second launch starts without downloading again.
  */
-const VERSION = '2026.12.07.1-web-da44504d3ad2';
+const VERSION = '2026.12.07.2-web-4df36309935b';
 const CHUNK_CACHE = 'sb-chunks-v1';
 let manifestPromise = null;
 
